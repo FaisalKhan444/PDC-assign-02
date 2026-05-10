@@ -1,0 +1,15 @@
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+
+studysync.db
+
+# pytest cache
+.pytest_cache/
+
+.env
